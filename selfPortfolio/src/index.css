@@ -1,0 +1,38 @@
+.customHeading{
+   font-size: 30px;
+    text-shadow: 2px 2px 2px red, 3px 2px 2px orange;
+}
+
+/* Img Css */
+.selfImage{
+    height: 75%;
+    width: 45%;
+
+}
+
+.headingTwo{
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  background-color: rgb(255, 250, 244);
+  padding: 30px;
+}
+.proListIcon{
+  color: rgb(0, 88, 34);
+  font-size: 25px;
+  padding-right: 15px;
+}
+.skillsHeading{
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  background-color: rgb(255, 250, 244);
+  padding: 30px;
+}
+.contactHead{
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  background-color: rgb(255, 250, 244);
+  padding: 30px; 
+}
