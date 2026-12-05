@@ -1,13 +1,15 @@
-import { useEffect, useState} from 'react'
+import { useEffect, useRef, useState} from 'react'
 import firstimg from '../assets/registerimg.webp'
-import { Link } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 import { ToastContainer } from 'react-toastify/unstyled'
 import { toast } from 'react-toastify'
 
-const Login = () => {
+const Login = ({setLoggeduser}) => {
   const [email, setEmail] = useState()
   const [passward, setPassward] = useState()
   const [regUser, setRegUser] = useState()
+  const navigate = useNavigate()
+  const inputRef = useRef()
 
 
   function fetchUsers(){
@@ -18,10 +20,15 @@ const Login = () => {
 
   function handleLogin(event) {
     event.preventDefault()
-    if(email == regUser.email){
-      if(passward == regUser.passward)
-        alert('login')
-      else{
+    if (!regUser) {
+      toast.error("No registered user found")
+      return
+    }
+    if(email === regUser.email){
+      if(passward === regUser.passward){
+        setLoggeduser(regUser)
+        navigate('/dash')
+      }else{
         toast.error('wrong passward')
       }
     }else{
@@ -32,6 +39,11 @@ const Login = () => {
   useEffect (()=>{
       fetchUsers()
   }, [])
+
+  useEffect(()=>{
+    inputRef.current.focus()
+  },[])
+  
 
 
 
@@ -49,8 +61,10 @@ const Login = () => {
               <div className="form-floating mb-3">
                 <input type="email" className="form-control"
                   id="floatingInput" placeholder="name@example.com"
-                  onChange={(e) => setEmail(e.target.value)} />
+                  onChange={(e) => setEmail(e.target.value)} 
+                  ref={inputRef} />
                 <label htmlFor="floatingInput">Email address</label>
+                {/* <button type="button" onClick={handleFocus}>focus on email</button> */}
               </div>
               <div className="form-floating mb-3">
                 <input type="current-password" className="form-control"

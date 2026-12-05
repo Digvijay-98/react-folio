@@ -1,6 +1,7 @@
-import axios, { create } from "axios";
+import axios from "axios";
 
-export const axiosInstance = create({
+export const axiosInstance = axios.create({
     baseURL:"https://fakestoreapi.com",
-    headers: { "Content-Type": "application/json" }
+    headers: { 
+        "Content-Type": "application/json" }
 })

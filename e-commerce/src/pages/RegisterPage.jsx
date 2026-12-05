@@ -44,13 +44,15 @@ const RegisterPage = () => {
                             <div className="form-floating mb-3">
                                 <input type="email" className="form-control"
                                     id="floatingInput" placeholder="name@example.com"
-                                    onChange={(e) => setEmail(e.target.value)} />
+                                    onChange={(e) => setEmail(e.target.value)}
+                                    required />
                                 <label htmlFor="floatingInput">Email address</label>
                             </div>
                             <div className="form-floating mb-3">
                                 <input type="current-password" className="form-control"
                                     id="floatingPassword" placeholder="Password"
-                                    onChange={(p) => setPassward(p.target.value)} />
+                                    onChange={(p) => setPassward(p.target.value)}
+                                    required />
                                 <label htmlFor="floatingPassword">Password</label>
                             </div>
                             <div className='text-center mt-3'>

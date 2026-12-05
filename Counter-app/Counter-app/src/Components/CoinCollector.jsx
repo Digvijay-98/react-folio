@@ -21,7 +21,6 @@ const CoinCollector = () => {
             setcoin(prev => prev-100)
             setlevel(prev => prev+1)
         } else {
-            toast.warn("get More Coins!");
         }
     }
     function reset(){
