@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 import Footer from "../components/Footer"
 import Navbar from "../components/Navbar"
 import ProductList from "../components/ProductList"
+import GameCoinCollector from "../components/GameCoinCollector"
 
 const Dashboard = ({loggedUser}) => {
 
@@ -28,6 +29,8 @@ const Dashboard = ({loggedUser}) => {
     <ProductList  products={products}  category={category}/>
 
     <Footer />
+
+    <GameCoinCollector />
 </>
   )
 }

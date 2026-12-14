@@ -6,7 +6,6 @@ import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import ProDetails from './components/ProDetails'
 import { useState } from 'react'
-import GameCoinCollector from './components/GameCoinCollector'
 import Cart from './pages/cart'
 
 function App() {
@@ -23,7 +22,7 @@ function App() {
         <Route path='/cart' element={<Cart/>}></Route>
       </Routes>
       </BrowserRouter>
-       <GameCoinCollector />
+       
     </>
   )
 }

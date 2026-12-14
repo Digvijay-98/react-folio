@@ -69,6 +69,17 @@ const AddMovie = ({ movieList, setMovieList }) => {
           <button type="submit" className="btn btn-primary">
             Add Movie
           </button>
+          <button
+            type="button"
+            className="btn btn-danger ms-4"
+            onClick={() => {
+              setTitle("");
+              setDescription("");
+              setRating("");
+            }}
+          >
+            Reset
+          </button>
         </form>
       </div>
     </div>
